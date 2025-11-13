@@ -1,0 +1,7 @@
+# Configuration file for router neighbors
+# One IP address per line
+# Lines starting with # are ignored
+
+# Example neighbors:
+# 192.168.1.2
+# 192.168.1.3
